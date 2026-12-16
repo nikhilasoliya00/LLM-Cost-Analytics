@@ -1,0 +1,4 @@
+model,input_per_1m,cached_input_per_1m,output_per_1m
+model-large,10.0,1.0,40.0
+model-medium,2.5,0.25,10.0
+model-small,0.8,0.08,3.2

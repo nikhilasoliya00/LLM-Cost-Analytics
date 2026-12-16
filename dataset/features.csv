@@ -1,0 +1,14 @@
+feature,team,task_type,complexity,static_prompt_share
+support-chat-assistant,Support,chat,complex,0.45
+ticket-tagging,Support,classification,simple,0.85
+reply-drafting,Support,generation,medium,0.5
+lead-summaries,Sales,summarisation,simple,0.3
+call-summaries,Sales,summarisation,medium,0.1
+email-personaliser,Sales,generation,medium,0.4
+code-review-bot,Engineering,code,complex,0.35
+docs-qa,Engineering,rag-qa,medium,0.2
+log-triage,Engineering,classification,simple,0.7
+invoice-extraction,Finance,extraction,simple,0.5
+report-narratives,Finance,generation,complex,0.3
+in-app-assistant,Product,chat,complex,0.4
+feedback-clustering,Product,classification,simple,0.6
