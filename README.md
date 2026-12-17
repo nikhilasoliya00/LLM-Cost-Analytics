@@ -1,6 +1,8 @@
 # LLM Cost Analytics
 
-An end-to-end analysis of what a company spends on language-model APIs, using SQL and Python. The company has 13 internal AI tools used by 5 teams. The goal is to answer the questions a finance or engineering lead would ask: why spend doubled, which tools cost the most, where money is wasted, whether teams are within budget, and what to fix first. The analysis ends with a priced savings plan and a December forecast.
+An end-to-end analysis of what a made-up company spends on language-model APIs, using SQL and Python. The company has 13 internal AI tools used by 5 teams. The goal is to answer the questions a finance or engineering lead would ask: why spend doubled, which tools cost the most, where money is wasted, whether teams are within budget, and what to fix first. The analysis ends with a priced savings plan and a December forecast.
+
+> **Note:** All data in this project is simulated (`generate_usage_data.py`, fixed seed) and the prices are illustrative. No real company, billing export or vendor price list was used. The project shows the method, and the numbers do not describe any real company.
 
 ## Project Objectives
 
